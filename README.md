@@ -135,5 +135,5 @@ ERP- RU-26-00329
 
 Branch & Semester: BTech CSE Core
 
-Email: Ankit.kumar.modi@rungta.org
+Email: bhavana.patel.patel@rungta.org
 
