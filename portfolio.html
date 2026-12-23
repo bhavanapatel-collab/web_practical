@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ankit | Portfolio</title>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Verdana, sans-serif;
+      margin: 0;
+      background: #0f172a;
+      color: #e2e8f0;
+      text-align: center;
+    }
+
+    nav {
+      background: #020617;
+      padding: 14px;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+      line-height: 2;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    section {
+      max-width: 600px;
+      margin: 20px auto;
+      padding: 20px;
+      background: #1e293b;
+      border: 1px solid #334155;
+    }
+
+    ul {
+      list-style-position: inside;
+      padding: 0;
+    }
+
+    img {
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    h1,
+    h2 {
+      color: #38bdf8;
+    }
+
+    section a {
+      color: #38bdf8;
+    }
+
+    /* Feedback form styles */
+    input,
+    textarea {
+      width: 90%;
+      padding: 10px;
+      margin: 8px 0;
+      background: #0f172a;
+      color: #e2e8f0;
+      border: 1px solid #334155;
+      font-family: Verdana, sans-serif;
+    }
+
+    button {
+      padding: 10px 20px;
+      margin-top: 8px;
+      background: #38bdf8;
+      color: #020617;
+      border: none;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #0ea5e9;
+    }
+
+    #feedback-message {
+      color: #38bdf8;
+      margin-top: 12px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Me</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    <a href="#feedback">Feedback</a>
+  </nav>
+
+  <section id="home">
+    <img src="profile .img.jpeg" alt="Ankit Kumar Modi" width="150" height="150">
+    <h1>Ankit Kumar Modi</h1>
+    <p>First-year student learning web development.</p>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am Ankit Kumar Modi, a first-year student at the School of Computer Science and Engineering, Rungta International Skills University. I have a keen interest in Python and web development, and I enjoy turning ideas into practical, working solutions.</p>
+    <p>In my free time, I like working on IoT projects. They give me the opportunity to connect software with hardware and to explore how technology can solve everyday problems.</p>
+    <p>I am currently building my skills in HTML, CSS and JavaScript. Every project helps me learn something new, strengthen my problem-solving ability and grow in confidence.</p>
+    <p>I am also open to freelance work. My goal is to keep learning, take on new challenges and create technology that is useful to people.</p>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <ul>
+      <li>First year, School of Computer Science and Engineering, Rungta International Skills University</li>
+      <li>Class 12 (PCMB): 82.8%</li>
+      <li>Class 10: 91.4%</li>
+    </ul>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>Python</li>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript (learning)</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <ul>
+      <li>Event Management Page (vibe coding)</li>
+      <li>Online Examination System (Python)</li>
+      <li>Personal Portfolio Website</li>
+      <li>Simple Calculator</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:ankit.kumar.modi@rungta.org">ankit.kumar.modi@rungta.org</a></p>
+    <p>Mobile: <a href="tel:+918789924820">8789924820</a></p>
+  </section>
+
+  <section id="feedback">
+    <h2>Feedback</h2>
+    <form id="feedback-form">
+      <input type="text" id="name" placeholder="Your Name" required><br>
+      <textarea id="message" rows="4" placeholder="Write your feedback here..." required></textarea><br>
+      <button type="submit">Submit Feedback</button>
+    </form>
+    <p id="feedback-message"></p>
+  </section>
+
+  <script>
+    const form = document.getElementById("feedback-form");
+    const responseText = document.getElementById("feedback-message");
+
+    form.addEventListener("submit", function(event) {
+      event.preventDefault(); // Stops the page from reloading
+
+      const name = document.getElementById("name").value;
+      responseText.textContent = "Thank you, " + name + "! Your feedback has been received.";
+
+      form.reset(); // Clears the input fields
+    });
+  </script>
+
+</body>
+</html>
